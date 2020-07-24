@@ -14,6 +14,6 @@ DoQ implementation based on [Picoquic](https://github.com/private-octopus/picoqu
 - **Version:** draft-00
 - **Roles:** client and server libraries, test client, test server
 - **Supported QUIC Protocol IDs:** `0xff00001d`, `0xff00001c`, `0xff00001b`
-- **Supported DoQ ALPN:** doq-h00
+- **Supported DoQ ALPN:** doq-i00
 - **Public server:**
   - TBD
